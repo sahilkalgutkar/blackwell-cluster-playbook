@@ -18,7 +18,7 @@ images:
   sglang: "lmsysorg/sglang:{sglang}"
   trtllm: "nvcr.io/nvidia/tensorrt-llm/release:{tensorrt-llm:bare}"
   dynamo-vllm: "nvcr.io/nvidia/ai-dynamo/vllm-runtime:{dynamo:bare}"
-  pytorch: "nvcr.io/nvidia/pytorch:{ngc-pytorch}-py3"   # 26.10: PyTorch 2.15, CUDA 13.4, TE 2.20
+  pytorch: "nvcr.io/nvidia/pytorch:{ngc-pytorch}-py3"   # 26.11: PyTorch 2.15, CUDA 13.5, TE 2.21
 
 host_packages:   # installed into the venv that runs bcp
   - "aiperf=={aiperf:bare}"
