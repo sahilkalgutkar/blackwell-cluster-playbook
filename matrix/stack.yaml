@@ -31,7 +31,7 @@ components:
   - name: dcgm-exporter
     source: github-release
     repo: NVIDIA/dcgm-exporter
-    pinned: "4.9.0"
+    pinned: "4.10.0"
     used_by: k8s/monitoring
 
   # ---- Communication and benchmarks ----------------------------------------
@@ -51,14 +51,14 @@ components:
   - name: nvbandwidth
     source: github-release
     repo: NVIDIA/nvbandwidth
-    pinned: "v0.11.0"
+    pinned: "v1.0.0"
     used_by: validate
 
   - name: hpc-benchmarks
     source: ngc
     repo: nvidia/hpc-benchmarks
     tag_pattern: '(\d\d\.\d\d)'
-    pinned: "26.02"
+    pinned: "26.11"
     used_by: hpc/jobs/hpl.sbatch
 
   # ---- Scheduling ----------------------------------------------------------
@@ -90,14 +90,14 @@ components:
   - name: kai-scheduler
     source: github-release
     repo: kai-scheduler/KAI-Scheduler
-    pinned: "v0.19.0"
+    pinned: "v0.19.1"
     used_by: k8s/kai
 
   # ---- Inference -----------------------------------------------------------
   - name: dynamo
     source: github-release
     repo: ai-dynamo/dynamo
-    pinned: "v1.7.0"
+    pinned: "v1.7.1"
     used_by: inference/dynamo, rental/day.yaml
 
   - name: aiperf
@@ -115,7 +115,7 @@ components:
   - name: sglang
     source: github-release
     repo: sgl-project/sglang
-    pinned: "v0.5.23"
+    pinned: "v1.0.0"
     used_by: rental/day.yaml
 
   - name: tensorrt-llm
